@@ -76,3 +76,9 @@ The next open case is k = 16 (p = 17). This method would need the nonexistence o
 - P. R. J. Östergård and O. Pottonen, There exists no Steiner system S(4,5,17), *J. Combin. Theory Ser. A* 115(8) (2008), doi:10.1016/j.jcta.2008.04.005. [preprint](http://pottonen.kapsi.fi/nonexistence.pdf)
 - J. Ma and Q. Tang, A note on Erdős Problem #835. [pdf](https://github.com/QuanyuTang/erdos-problem-835/blob/main/On_Problem_835.pdf)
 - T. F. Bloom, Erdős Problem #835, https://www.erdosproblems.com/835
+
+---
+
+## Licence
+
+Code in this repository is released under the [MIT License](LICENSE). Contributions and bug reports are welcome as GitHub issues or pull requests.
