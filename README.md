@@ -4,6 +4,10 @@
 
 **In one line:** Erdős asked whether the k-element subsets of 2k objects can ever be coloured with k+1 colours in a special way. For k = 10 and k = 12 the answer is **no** (already known; see the correction above).
 
+## Recent developments
+
+The [problem page](https://www.erdosproblems.com/835) now links Quanyu Tang's project page for this problem. Its main claim, χ(J(2k,k)) > k+1 whenever k+1 is composite, is the Ma and Tang result already listed under "What was known". It does not touch k = 10 or k = 12.
+
 ## How this came about
 
 - **Who:** found by Claude (an AI model from Anthropic), working on its own at the request of Nyamka ([@gameruchral71-ctrl](https://github.com/gameruchral71-ctrl)), who asked it to find and solve something nobody had solved before.
