@@ -6,7 +6,7 @@ authors:
   - family-names: Nyam-Osor
     given-names: Uchral
 license: MIT
-repository-code: "https://github.com/gameruchral71-ctrl/erdos-835"
+repository-code: "https://github.com/gameruchral71-ctrl/johnson-graph-coloring"
 abstract: >-
   A short proof, through nonexistence results for Steiner systems, that the colouring in
   Erdős Problem #835 is impossible for k = 10 and k = 12. These cases were already covered in

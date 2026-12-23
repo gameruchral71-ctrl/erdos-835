@@ -1,6 +1,6 @@
 # Erdős Problem #835 for k = 10 and k = 12: a short proof through Steiner systems
 
-[![checks](https://github.com/gameruchral71-ctrl/erdos-835/actions/workflows/checks.yml/badge.svg)](https://github.com/gameruchral71-ctrl/erdos-835/actions/workflows/checks.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![checks](https://github.com/gameruchral71-ctrl/johnson-graph-coloring/actions/workflows/checks.yml/badge.svg)](https://github.com/gameruchral71-ctrl/johnson-graph-coloring/actions/workflows/checks.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **Correction (18 Oct 2026): this result was not new.** Earlier we could not reach the erdosproblems.com forum, and we missed a comment in the [#835 thread](https://www.erdosproblems.com/forum/thread/835). It already concludes that the colouring is impossible for every 3 ≤ k ≤ 14, which includes k = 10 and k = 12. It uses the recursive Johnson bound for constant-weight codes A(n,4,w), a closely related argument, and reports a check for k ≤ 500 with only k = 16, 112, 256, 268 left. The argument below is an independent rediscovery through Steiner systems. We make no claim of priority. On 23 Dec 2026 the statements below that called these cases open were corrected to match; the earlier wording is in the git history.
 
