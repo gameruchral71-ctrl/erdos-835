@@ -1,6 +1,8 @@
-# Two open cases of Erdős Problem #835 settled (k = 10 and k = 12)
+# Erdős Problem #835 for k = 10 and k = 12: a short proof through Steiner systems
 
-> **Correction (18 Oct 2026): this result was not new.** Earlier we could not reach the erdosproblems.com forum, and we missed a comment in the [#835 thread](https://www.erdosproblems.com/forum/thread/835). It already concludes that the colouring is impossible for every 3 ≤ k ≤ 14, which includes k = 10 and k = 12. It uses the recursive Johnson bound for constant-weight codes A(n,4,w), a closely related argument, and reports a check for k ≤ 500 with only k = 16, 112, 256, 268 left. The argument below is an independent rediscovery through Steiner systems. We make no claim of priority, and the "nobody had answered" statements below are wrong.
+[![checks](https://github.com/gameruchral71-ctrl/erdos-835/actions/workflows/checks.yml/badge.svg)](https://github.com/gameruchral71-ctrl/erdos-835/actions/workflows/checks.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+> **Correction (18 Oct 2026): this result was not new.** Earlier we could not reach the erdosproblems.com forum, and we missed a comment in the [#835 thread](https://www.erdosproblems.com/forum/thread/835). It already concludes that the colouring is impossible for every 3 ≤ k ≤ 14, which includes k = 10 and k = 12. It uses the recursive Johnson bound for constant-weight codes A(n,4,w), a closely related argument, and reports a check for k ≤ 500 with only k = 16, 112, 256, 268 left. The argument below is an independent rediscovery through Steiner systems. We make no claim of priority. On 23 Dec 2026 the statements below that called these cases open were corrected to match; the earlier wording is in the git history.
 
 **In one line:** Erdős asked whether the k-element subsets of 2k objects can ever be coloured with k+1 colours in a special way. For k = 10 and k = 12 the answer is **no** (already known; see the correction above).
 
@@ -10,15 +12,15 @@ The [problem page](https://www.erdosproblems.com/835) now links Quanyu Tang's pr
 
 ## How this came about
 
-- **Who:** found by Claude (an AI model from Anthropic), working on its own at the request of Nyamka ([@gameruchral71-ctrl](https://github.com/gameruchral71-ctrl)), who asked it to find and solve something nobody had solved before.
+- **Who:** found by Claude (an AI model from Anthropic), working on its own at the request of Uchral Nyam-Osor ([@gameruchral71-ctrl](https://github.com/gameruchral71-ctrl)), who asked it to look for an unsolved problem.
 - **How long:** about 40 minutes on 2026-10-17, counting from the request (15:25 UTC) to the finished, checked write-up (about 16:07 UTC). That time included scanning the Erdős problem database and ruling out three other problems (#307, #647 and #1056) before arriving at this one.
-- **Has anyone done it before?** As far as we could find, no. On 2026-10-17 the [problem page](https://www.erdosproblems.com/835), its forum thread, the latest paper on the problem (Ma and Tang) and DeepMind's formal-conjectures file all still treat k = 10 and k = 12 as open, and none of them uses the argument below. We cannot rule out that someone has written it down somewhere we did not see.
+- **Has anyone done it before?** Yes. The problem's forum thread already covered both cases; see the correction at the top. We missed it on 2026-10-17 because the forum was not reachable from our environment.
 - **Not yet peer reviewed.** The proof is short and every step is spelled out below, so anyone can check it. Corrections are welcome as GitHub issues.
-- **What it does not do:** it does not solve the whole problem. Erdős asked whether *any* k works, and k = 16, 18, 22, … are still open. The proof also relies on two computer searches published by other researchers (Mendelsohn and Hung, 1972; Östergård and Pottonen, 2008). Those searches did the heavy lifting; the new step is connecting them to this problem.
+- **What it does not do:** it does not solve the whole problem. Erdős asked whether *any* k works, and k = 16, 18, 22, … are still open. The proof also relies on two computer searches published by other researchers (Mendelsohn and Hung, 1972; Östergård and Pottonen, 2008). Those searches did the heavy lifting; the step here is connecting them to this problem.
 
 ---
 
-**Result.** χ(J(20,10)) ≥ 12 and χ(J(24,12)) ≥ 14. So Erdős's colouring in Problem 835 is impossible for k = 10 and k = 12. Before this note, these were the two smallest open cases.
+**Result.** χ(J(20,10)) ≥ 12 and χ(J(24,12)) ≥ 14. So Erdős's colouring in Problem 835 is impossible for k = 10 and k = 12. Both cases were already covered in the forum thread; see the correction at the top.
 
 ## The problem
 
@@ -28,7 +30,7 @@ What was known (from the problem page, its forum and the formal-conjectures repo
 
 - 3 ≤ k ≤ 8 are ruled out by known chromatic-number data.
 - Ma and Tang ([note](https://github.com/QuanyuTang/erdos-problem-835/blob/main/On_Problem_835.pdf)) ruled out every k > 2 with k+1 composite. A forum comment (AlphaProof, December 2025) gives a second proof for odd k.
-- So the open cases are k = p − 1 for a prime p ≥ 11, namely k = 10, 12, 16, 18, 22, … The forum suggests looking at Steiner systems S(k−1, k, 2k), but no case had been settled that way.
+- That leaves k = p − 1 for a prime p ≥ 11, namely k = 10, 12, 16, 18, 22, … The forum thread also rules out k = 10 and k = 12 (see the correction at the top) and suggests looking at Steiner systems S(k−1, k, 2k).
 
 ## Proof
 
@@ -62,7 +64,7 @@ The next open case is k = 16 (p = 17). This method would need the nonexistence o
 
 - Lemma 1 and Lemma 2 are elementary, and the link between Johnson-graph colourings and large sets of Steiner systems is known in design theory.
 - The nonexistence of S(4,5,15) and S(4,5,17) is published work by others. Both rely on large computer searches, which I did not re-run.
-- New here: putting these together to settle k = 10 and k = 12. As of 2026-10-17, the problem page, its forum thread, the Ma–Tang note and the formal-conjectures file all treat these cases as open. Nobody there mentions S(4,5,15) or S(4,5,17).
+- The conclusion for k = 10 and k = 12 is not new: the forum thread reaches it through a recursive Johnson bound. What this note adds is a short, self-contained route through the published nonexistence of S(4,5,15) and S(4,5,17).
 - Problem 835 itself stays open. It asks whether *some* k works, and k = 16, 18, 22, … are still undecided.
 
 ## Computer checks
@@ -85,4 +87,4 @@ The next open case is k = 16 (p = 17). This method would need the nonexistence o
 
 ## Licence
 
-Code in this repository is released under the [MIT License](LICENSE). Contributions and bug reports are welcome as GitHub issues or pull requests.
+Code in this repository is released under the [MIT License](LICENSE). Contributions and bug reports are welcome as GitHub issues or pull requests. To cite this note, see [CITATION.cff](CITATION.cff).
