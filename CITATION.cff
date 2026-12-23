@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this note or code, please cite it as below. It is an independent rediscovery and has not been peer-reviewed."
+title: "Erdős Problem #835 for k = 10 and k = 12: a short argument through Steiner systems"
+type: software
+authors:
+  - family-names: Nyam-Osor
+    given-names: Uchral
+license: MIT
+repository-code: "https://github.com/gameruchral71-ctrl/erdos-835"
+abstract: >-
+  A short proof, through nonexistence results for Steiner systems, that the colouring in
+  Erdős Problem #835 is impossible for k = 10 and k = 12. These cases were already covered in
+  the problem's forum thread; no priority is claimed. Written by Claude (Anthropic's AI model)
+  in a project directed by Uchral Nyam-Osor.
